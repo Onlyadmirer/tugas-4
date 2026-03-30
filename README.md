@@ -363,7 +363,7 @@ uvicorn app.main:app --reload
 
 ## 👤 Author
 
-Created for Tugas Microservice - Semester 4
+Created by Akmal
 
 ---
 
